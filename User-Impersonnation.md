@@ -1,5 +1,7 @@
 User impersonnation
 ----
+_**Note: This feature works only for Windows hosts.**_
+
 When laZagne is launched with admin privileges (UAC bypassed) or System, it manages to retrieve passwords from other users. It uses two ways to do that: 
 
 * If a process from another user is launched (using runas or if many users are connected to the same host), it manages to steal a process token to launch laZagne with its privileges (this is the best way). It could retrieve passwords stored encrypted with the Windows API. To work, the LaZagne binary has to be located in a folder that all users could access (e.g. C:\\)
