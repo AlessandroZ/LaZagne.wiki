@@ -15,7 +15,7 @@ Download this project on https://github.com/n1nj4sec/memorpy and place the memor
 * Create the executable file:`python pyinstaller.py --onefile lazagne.py`
 
 ### For Windows only
-* To get a better compatibility between systems, msvcp100.dll and msvcp100.dll could be added. These files could be found in "C:\Windows\System32\". Place it on the root folder of the pyinstaller directory.
+* To get a better compatibility between systems, msvcp100.dll and msvcr100.dll could be added. These files could be found in "C:\Windows\System32\". Place it on the root folder of the pyinstaller directory.
 
 * Create a .spec file adding all options wanted. Mine is as follow:
 
@@ -35,7 +35,7 @@ pyz = PYZ(a.pure)
 exe = EXE(pyz,
           a.scripts,
 		  a.binaries + [('msvcp100.dll', 'msvcp100.dll', 'BINARY'),
-						('msvcr90.dll', 'msvcr90.dll', 'BINARY')]
+						('msvcr100.dll', 'msvcr100.dll', 'BINARY')]
 		  if sys.platform == 'win32' else a.binaries,
           a.zipfiles,
           a.datas,
