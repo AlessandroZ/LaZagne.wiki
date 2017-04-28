@@ -5,7 +5,9 @@ To compile the source code, some external libraries are required. _**Python 2.7*
 * For Windows
 	* Microsoft Visual C++ Compiler for Python 2.7: https://www.microsoft.com/en-us/download/details.aspx?id=44266
 	* `pip install pycrypto pyasn1 psutil`
+	* `pip install https://github.com/n1nj4sec/memorpy/archive/master.zip`
 
 * For Linux
 	* `pip install pycrypto pyasn1 dbus-python`
+	* `pip install https://github.com/n1nj4sec/memorpy/archive/master.zip`
 	* `apt-get install python-gnomekeyring python-kde4`
