@@ -1,15 +1,3 @@
-### Temporary note: ###
-_memorpy_ will be soon embedded as package, however now it's not, so you should add it manually. 
-
-Download this project on https://github.com/n1nj4sec/memorpy and place the memorpy directory (https://github.com/n1nj4sec/memorpy/tree/master/memorpy) in the memory directory of lazagne (https://github.com/AlessandroZ/LaZagne/tree/master/Windows/lazagne/softwares/memory). On windows the structure of the directory will be as follow:
-```
-├── __init__.py
-├── keepass.py
-├── libkeepass
-├── memorpy
-├── memorydump.py
-```
-
 ## Using pyinstaller
 * Download pyinstaller: https://github.com/pyinstaller/pyinstaller
 * Create the executable file:`python pyinstaller.py --onefile lazagne.py`
