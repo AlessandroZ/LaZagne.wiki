@@ -1,6 +1,6 @@
 ## Using pyinstaller
-* Download pyinstaller: https://github.com/pyinstaller/pyinstaller
-* Create the executable file:`python pyinstaller.py --onefile lazagne.py`
+* Download pyinstaller: https://github.com/pyinstaller/pyinstaller or `pip install pyinstaller`
+* Create the executable file:`python pyinstaller.py --onefile -w lazagne.py`
 
 ### For Windows only
 * To get a better compatibility between systems, msvcp100.dll and msvcr100.dll could be added. These files could be found in "C:\Windows\System32\". Place it on the root folder of the pyinstaller directory.
