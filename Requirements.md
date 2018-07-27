@@ -13,4 +13,4 @@ To compile the source code, some external libraries are required. _**Python 2.7*
 	* `apt-get install python-gnomekeyring python-kde4 python-dbus`
 
 * For Mac
-	* `pip install pycrypto pyasn1`
+	* `pip install pyasn1`
