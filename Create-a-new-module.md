@@ -16,10 +16,10 @@ To do that, some code standards are to be met:
 	* Optional: you could use the function "print_debug" to print your output. It will be printed when the "-v" option is used.
 
 Here is an example of the structure of a basic class:
-![](https://raw.githubusercontent.com/AlessandroZ/LaZagne/master/pictures/create_module.png)
+![](https://user-images.githubusercontent.com/10668373/43320576-3570d1a4-91a9-11e8-9647-0e597bb4e595.png)
 
 * Add on the config.manageModules.py file your class name and your import
-![](https://raw.githubusercontent.com/AlessandroZ/LaZagne/master/pictures/moduleInfo_new_module.png)
+![](https://user-images.githubusercontent.com/10668373/43320606-4f37877c-91a9-11e8-906b-cbc585167172.png)
 
 Run lazagne, your new module should be launched. 
 
