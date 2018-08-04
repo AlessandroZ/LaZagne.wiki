@@ -10,7 +10,6 @@ To compile the source code, some external libraries are required. _**Python 2.7*
 * For Linux
 	* `pip install pyasn1`
 	* `pip install https://github.com/n1nj4sec/memorpy/archive/master.zip`
-	* `apt-get install python-kde4 python-dbus`
 
 * For Mac
 	* `pip install pyasn1`
