@@ -1,9 +1,9 @@
 ## Using pyinstaller
 * Download pyinstaller: https://github.com/pyinstaller/pyinstaller or `pip install pyinstaller`
-* Create the executable file:`python pyinstaller.py --onefile -w lazagne.py`
+* Create the executable file:`pyinstaller --onefile -w lazagne.py`
 
 ### For Windows only
-* To get a better compatibility between systems, msvcp100.dll and msvcr100.dll could be added. These files could be found in "C:\Windows\System32\". Place it on the root folder of the pyinstaller directory.
+* To get a better compatibility between systems, msvcp100.dll and msvcr100.dll could be added. These files could be found in "C:\Windows\System32\". Place them in the Windows folder of the project.
 
 * Create a .spec file adding all options wanted. Mine is as follow:
 
@@ -43,4 +43,4 @@ exe = EXE(
 
 ```
 
-* Generate your executable file: `python pyinstaller.py --onefile -w lazagne.spec`
+* Generate your executable file: `pyinstaller --onefile -w lazagne.spec`
