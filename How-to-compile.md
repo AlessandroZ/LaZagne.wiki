@@ -1,5 +1,5 @@
 ## Using pyinstaller
-* Download pyinstaller: https://github.com/pyinstaller/pyinstaller or `pip install pyinstaller`
+* Download [pyinstaller](https://github.com/pyinstaller/pyinstaller) or `pip install pyinstaller`
 * Create the executable file:`pyinstaller --onefile -w lazagne.py`
 
 ### For Windows only
