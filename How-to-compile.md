@@ -1,6 +1,6 @@
 ## Using pyinstaller
 * Download [pyinstaller](https://github.com/pyinstaller/pyinstaller) or `pip install pyinstaller`
-* Create the executable file:`pyinstaller --onefile -w lazagne.py`
+* Create the executable file:`pyinstaller --onefile -w laZagne.py`
 
 ### For Windows only
 * Install [PyWin32](https://pypi.org/project/pywin32/#files).
